@@ -4,7 +4,7 @@ yay = ["gamemode", "vlc", "obs-studio", "zen-browser", "steam", "vesktop-bin", "
 start_pacman = ["reflector", "rsync", "curl"]
 
 os.system("sudo pacman -S --needed base-devel git --noconfirm")
-git clone https://aur.archlinux.org/yay.git
+# git clone https://aur.archlinux.org/yay.git
 
 os.system("sudo reflector --verbose --country 'Russia' -l 30 --sort rate --save /etc/pacman.d/mirrorlist")
 st = "yay -Sy --noconfirm "
